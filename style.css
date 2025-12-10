@@ -1,0 +1,112 @@
+main {
+    max-width:480px;
+    margin:60px auto;
+    font-family: 'Delius', cursive;
+    padding:20px;
+}
+
+#message {
+    padding:8px 12px;
+    border-radius:6px;
+    margin-bottom:12px;
+    display:none;
+}
+
+#username,
+#email,
+#password {
+    width:100%;
+    padding:8px;
+    margin:6px 0 12px;
+}
+
+body{
+    background-color:#ffe6cf;
+}
+
+.header {
+    align-content: center;
+    display: block;
+    margin: auto;
+}
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150%;
+    height: 150%;
+    z-index: -1;
+    opacity: 0.4;
+}
+
+.row { 
+    display:flex; 
+    gap:8px; 
+}
+
+.align-center { 
+    align-items:center; 
+}
+
+.mb-16 { 
+    margin-bottom:16px; 
+}
+
+.mb-12 { 
+    margin-bottom:12px; 
+}
+
+/* buttons */
+.btn { 
+    padding:8px; 
+}
+
+.btn.primary, #loginBtn { 
+    display:flex; 
+    padding:10px; 
+}
+
+/* leaderboard specific */
+.leaderboard-wrap { 
+    display:block; 
+    margin-top:18px; 
+}
+
+.leaderboard-table { 
+    width:100%; 
+    border-collapse:collapse; 
+}
+
+.leaderboard-table th,
+.leaderboard-table td { 
+    padding:6px; 
+    border-bottom:1px solid #f0f0f0; 
+    text-align:left; 
+}
+
+.leaderboard-table th { 
+    width:auto; 
+}
+
+.muted { 
+    margin-top:18px; 
+    color:#444; 
+    font-size:13px; 
+}
+
+/* ensure border sits behind content and is centered */
+.border {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    width: 600px;
+    height: 800px;
+    border: 10px solid #000000;
+    box-sizing: border-box;
+    border-radius: 5%;
+    pointer-events: none;
+    z-index: -1;
+}

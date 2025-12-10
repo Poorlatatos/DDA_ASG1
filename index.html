@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Delius&display=swap" rel="stylesheet">    
+</head>
+<body>
+    <img class="background" src="IMGS/Sprinkles.png">
+    <div class="border"></div>
+    <main>
+        <img class="header" src="IMGS/DOH.png" alt="Logo" width="300" height="300">
+        <div class="middle">
+            <div id="message"></div>
+
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="email@example.com">
+
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="password">
+            <div class="row mb-16">
+                <button id="loginBtn" class="btn primary">Login</button>
+            </div>
+
+            <div class="row align-center">
+                <button id="signoutBtn" class="btn">Sign Out</button>
+                <button id="leaderboardPageBtn" class="btn" disabled>Leaderboard</button>
+                <div style="flex:1;color:#666;font-size:13px;">Signed-in user: <span id="currentUser">none</span></div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="firebase.js"></script>
+</body>
+</html>
